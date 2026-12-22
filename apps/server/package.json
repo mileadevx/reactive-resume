@@ -39,7 +39,7 @@
 		"@better-auth/passkey": "^1.7.2",
 		"@bramus/specificity": "^2.4.2",
 		"@hono/node-server": "^2.1.1",
-		"@modelcontextprotocol/sdk": "^1.30.0",
+		"@modelcontextprotocol/sdk": "^1.32.0",
 		"@orpc/client": "^1.15.0",
 		"@orpc/experimental-ratelimit": "^1.15.0",
 		"@orpc/json-schema": "^1.15.0",
