@@ -55,7 +55,7 @@
 		"@types/pg": "^8.23.1",
 		"@vitest/coverage-v8": "^5.0.0",
 		"github-actionlint": "1.7.12",
-		"happy-dom": "^20.14.0",
+		"happy-dom": "^21.0.4",
 		"knip": "^6.34.0",
 		"lefthook": "^2.1.12",
 		"markdownlint-cli2": "0.23.2",
