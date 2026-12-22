@@ -59,7 +59,7 @@
 		"@uiw/color-convert": "^2.10.3",
 		"ai": "^7.0.92",
 		"bcrypt": "^6.0.0",
-		"better-auth": "1.7.2",
+		"better-auth": "1.7.16",
 		"cjk-regex": "^3.4.0",
 		"css-tree": "^3.2.1",
 		"deepmerge-ts": "^8.0.2",
